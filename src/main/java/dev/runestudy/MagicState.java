@@ -16,6 +16,7 @@ public class MagicState extends PersistentState {
         public int mana;
         public int known;    // битовая маска выученных заклинаний
         public int selected; // номер выбранного заклинания
+        public int pending;  // руны в круге великого стола, не сохраняется
 
         public int maxMana() {
             return 40 + level * 20;
