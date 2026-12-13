@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "runestudy:block/rune_table"
+    }
+  }
+}

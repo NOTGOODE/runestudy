@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "runestudy",
+  "version": "0.1.0",
+  "name": "Rune Study",
+  "description": "Discover spells by combining runes.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.runestudy.RuneStudy"
+    ]
+  },
+  "depends": {
+    "minecraft": "~1.21.1",
+    "fabricloader": ">=0.16.0",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
